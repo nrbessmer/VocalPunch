@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.22)
-project(VocalPunch VERSION 1.3.0)
+project(VocalPunch VERSION 1.3.1)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_OSX_DEPLOYMENT_TARGET "12.0" CACHE STRING "" FORCE)
@@ -23,6 +23,7 @@ juce_add_plugin(VocalPunch
     PLUGIN_CODE              Vpch
     FORMATS                  AU VST3 Standalone
     PRODUCT_NAME             "VocalPunch"
+    ICON_BIG                 "${CMAKE_CURRENT_SOURCE_DIR}/Resources/TullyIcon.png"
     IS_SYNTH                 FALSE
     NEEDS_MIDI_INPUT         FALSE
     NEEDS_MIDI_OUTPUT        FALSE
